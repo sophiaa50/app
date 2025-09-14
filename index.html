@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang = "pt-BR">
+<head>
+<link ref="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff5733">
+<meta charset="UTF-8">
+<meta name="viewport" corrent="width=device-width", initial-scale="1.0>">
+<title> Today's Music </title>
+<link rel="stylesheet" href="sytle.css">
+</head>
+
+<body>
+<h1> 🎶DESCUBRA A SUA MÚSICA DE HOJE!
+</h1> <br> 
+<div class="card" id="music-card">
+<h1> A Sua Música É: </h1>
+<h2 id="music-title"> </h2>
+<a id="music-link" href="#"
+target="_blank"> Ouça agora no Youtube </a> 
+<br> <br> <br>
+<a id="translation-link" target="_blank"> Ver a letra da música</a>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<button onclick= "trocarMusica()">Trocar Sua Música.</button>
+</div>
+
+<script src="music.js">
+    </script>
+
+    <script>
+
+if("serviceWorker" in navigator) {
+navigator.serviceWorker.register("sw.js")
+.then(()  =>console.log("O service worker está registrado")) 
+.catch(err => console.log("Erro no registro do service worker", err)); 
+}
+
+</script>
+
+</body>
+</html>
+
